@@ -4,7 +4,11 @@
 An academic machine learning and business analytics project investigating NFL betting-market efficiency, game-outcome prediction, and the feasibility of a competitively priced sportsbook.
 
 The project includes three research notebooks and a functional interactive AI Sportsbook prototype that translates research findings into customer-facing and business management dashboards.
+## Presentation and Interactive Demonstration
 
+- [Final PowerPoint Presentation](NFL_Sportsbook_Broadcast_Final.pptx) — Research findings, business implications, and AI investment opportunities for bettors, sportsbook operators, and investors.
+- [Interactive Sportsbook Prototype](NFL_Sportsbook_Interactive.html) — Download the HTML file and open it in a web browser. No Google Colab required.
+- [AI Sportsbook Prototype Notebook](NFL_AI_Sportsbook_Prototype.ipynb) — Python-based implementation and interactive dashboards.
 ## Research questions
 
 - Do closing betting lines predict outcomes more accurately than opening lines?
