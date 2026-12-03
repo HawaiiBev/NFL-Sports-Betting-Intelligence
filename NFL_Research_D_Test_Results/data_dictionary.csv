@@ -1,0 +1,80 @@
+Variable,Definition,Unit
+season,NFL season,Year
+snapshot,Opening or closing odds observation,Category
+game_id,Unique game identifier,Identifier
+kickoff,Scheduled game start,Datetime
+week,NFL season week,Integer
+game_type,Type of NFL game,Category
+home_team,Home team,Category
+away_team,Away team,Category
+home_score,Final home team score,Points
+away_score,Final away team score,Points
+sportsbook,Sportsbook identifier,Category
+moneyline_home,Home team American odds,American odds
+moneyline_away,Away team American odds,American odds
+spread_home,Home team point spread,Points
+spread_home_odds,Home spread price,American odds
+spread_away_odds,Away spread price,American odds
+total,Combined points betting line,Points
+over_odds,Price for exceeding total,American odds
+under_odds,Price for falling below total,American odds
+home_implied,Home implied probability before removing margin,Probability
+away_implied,Away implied probability before removing margin,Probability
+combined_probability,Sum of implied probabilities,Ratio
+home_fair_prob,Normalized home implied probability,Probability
+away_fair_prob,Normalized away implied probability,Probability
+home_win,Home victory indicator,Binary
+is_tie,Game ended in a tie,Boolean
+consensus_prob,Mean home fair probability across books,Probability
+pinnacle_prob,Pinnacle home fair probability,Probability
+market_disagreement,Standard deviation of sportsbook fair probabilities,Probability units
+market_overround,Mean sportsbook overround,Percent
+book_count,Number of available sportsbooks,Count
+overround_pct,"Combined implied probability minus one, multiplied by 100",Percent
+overround,Pricing margin above total fair probability,Decimal ratio
+hybrid_prob,80% Pinnacle and 20% Logistic Regression probability,Probability
+strategy,Simulated sportsbook pricing strategy,Category
+home_probability,Home probability used for pricing,Probability
+home_decimal_odds,Prototype home team payout multiplier,Decimal odds
+away_decimal_odds,Prototype away team payout multiplier,Decimal odds
+theoretical_hold,Overround divided by one plus overround,Decimal ratio
+scenario,Hypothetical wagering distribution,Category
+handle,Total simulated amount wagered per game,USD
+home_stake,Amount wagered on home team,USD
+away_stake,Amount wagered on away team,USD
+customer_payout,Total payout including returned winning stake,USD
+gross_profit,Handle minus customer payout,USD
+total_handle,Aggregate amount wagered,USD
+profit_volatility,Standard deviation of single-game gross profit,USD
+worst_game,Minimum single-game gross profit,USD
+losing_games,Number of games with negative gross profit,Count
+realized_hold_pct,Simulated gross profit divided by handle,Percent
+gaming_tax,Assumed tax on positive aggregate gross revenue,USD
+variable_cost,Assumed variable operating expenses,USD
+operating_profit,Gross profit minus modeled taxes and expenses,USD
+contribution_rate,Profit after tax and variable costs per dollar wagered,Decimal ratio
+target_profit,Traditional sportsbook operating profit benchmark,USD
+required_handle,Handle needed to match traditional operating profit,USD
+required_growth_pct,Additional handle needed to match traditional profit,Percent
+Model,Probability prediction method,Category
+Accuracy,Fraction of correct outcome classifications,Ratio
+Brier Score,Mean squared probability prediction error,Score
+Log Loss,Mean negative log probability of observed outcome,Score
+ROC AUC,Area under receiver operating characteristic curve,Score
+AI Weight,Logistic Regression contribution to hybrid probability,Decimal ratio
+average_home,Mean sampled home decimal odds,Decimal odds
+average_away,Mean sampled away decimal odds,Decimal odds
+best_home,Highest sampled home decimal odds,Decimal odds
+best_away,Highest sampled away decimal odds,Decimal odds
+quotes,Number of evaluated game-side prices,Count
+beat_market_average_pct,Quotes exceeding sampled average price,Percent
+match_or_beat_best_pct,Quotes matching or exceeding sampled best price,Percent
+average_payout_improvement_pct,Mean relative quoted payout difference from market average,Percent
+average_difference_from_best_pct,Mean relative quoted payout difference from market best,Percent
+Market Weight,Pinnacle probability contribution to the hybrid model,Decimal ratio
+average_books,Average number of sportsbooks available per game,Count
+average_overround,Mean sportsbook overround,Percent
+games,Number of games included in the analysis,Count
+matched_games,Number of games with coverage across all selected sportsbooks,Count
+mean_disagreement,Mean game-level standard deviation of sportsbook fair probabilities,Probability units
+median_disagreement,Median game-level standard deviation of sportsbook fair probabilities,Probability units
